@@ -22,6 +22,13 @@ Add a new issue and branch for the processing, for example:
 issue: New data for preparing ERA5 3D data 
 create branch: 7_era5-3d_pjg  (for issue #7)
 
+Checkout branch and add a new "source_id" and "institution_ids.py" as needed in /export/gleckler1/git/PCMDIobs-cmor-tables/src/
+
+Before running CMOR, update PCMDIobs CMOR tables by running 
+
+/export/gleckler1/git/PCMDIobs-cmor-tables/src/writeJson.py
+
+
 ## Using CMOR to prepare the data
 
 Many examples are available at https://github.com/PCMDI/PCMDIobs-cmor-tables/tree/master/inputs 
