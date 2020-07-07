@@ -1,7 +1,7 @@
 
 # Overview # 
 
-This repo is used to curate gridded datasets used in support of the PMP and E3SM diagnostics and other CMEC related activities.  It is tightly aligned with the obs4MIPs data specifications and therefore the organization of CMIP data.  A simple overview of the process to add new data is as follows:  1) download the data needed, 2) develop a CMOR3 python script and input json file, and 3) process the data.
+This repo is used to curate gridded datasets used in support of the PMP and E3SM diagnostics and other CMEC related activities.  It is tightly aligned with the obs4MIPs data specifications and therefore the organization of CMIP data.  A simple overview of the process to add new data is as follows:  1) download and document the data needed, 2) create an issue and branch for processing this data, 3) develop a CMOR3 python script and input json file, and 4) test-process the data, 5) create a pull-request for the team to confirm before merging to master and processing into the database.
 
 ### Installing CMOR3 required utilities
 
