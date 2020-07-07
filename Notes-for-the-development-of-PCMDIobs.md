@@ -17,6 +17,12 @@ At LLNL, desired datasets are added by one of the team members (with permissions
 
 ## Using CMOR to prepare the data
 
+Many examples are available at https://github.com/PCMDI/PCMDIobs-cmor-tables/tree/master/inputs 
+
+Once set up, a typical execution is:
+
+python runCmor_CERES4.1_2D.py
+
 
 
 
