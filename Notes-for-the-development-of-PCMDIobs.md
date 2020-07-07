@@ -3,7 +3,7 @@
 
 This repo is used to curate gridded datasets used in support of the PMP and E3SM diagnostics and other CMEC related activities.  It is tightly aligned with the obs4MIPs data specifications and therefore the organization of CMIP data.  A simple overview of the process to add new data is as follows:  1) download the data needed, 2) develop a CMOR3 python script and input json file, and 3) process the data.
 
-The current version is python 3 compatible and uses CDMS2 to read in the data and re-write it with CMOR3.  All necessary software needed for this process is available via conda:
+The current version is python 3 compatible and uses CDMS2 to read in data and process it with CMOR3.  All necessary software needed for this process is available via conda:
 
 conda create -n MY_ENV_NAME -c conda-forge cmor cdms2 cdutil python=3.8
 
