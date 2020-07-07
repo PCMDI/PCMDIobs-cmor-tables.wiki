@@ -35,10 +35,14 @@ Before running CMOR, update PCMDIobs CMOR tables by running
 ## Using CMOR to prepare the data
 
 Many examples are available at https://github.com/PCMDI/PCMDIobs-cmor-tables/tree/master/inputs 
+This requires an "input JSON" file and a python code for processing the data with CMOR.
 
 Once set up, a typical execution is:
 
-python runCmor_CERES4.1_2D.py
+> python runCmor_CERES4.1_2D.py   
+(This code read the input JSON https://github.com/PCMDI/PCMDIobs-cmor-tables/blob/master/inputs/CERES4.1-input.json)
+
+Note: Special attention is required for data on multiple vertical levels. 
 
 A dry-run should be external to the PCMDIobs database.  Once successfully tested, create a pull request for the team to verify before merging to master.
 
