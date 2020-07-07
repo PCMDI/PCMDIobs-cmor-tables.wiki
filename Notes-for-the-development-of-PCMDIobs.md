@@ -5,8 +5,8 @@ This repo is used to curate gridded datasets used in support of the PMP and E3SM
 
 The current version is python 3 compatible and uses CDMS2 to read in the data and re-write it with CMOR3.  All necessary software needed for this process is available via conda:
 
+conda create -n MY_ENV_NAME -c conda-forge cmor cdms2 cdutil python=3.8
 
- 
    
 ***
 
