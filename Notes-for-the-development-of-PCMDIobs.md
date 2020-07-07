@@ -11,9 +11,16 @@ conda create -n MY_ENV_NAME -c conda-forge cmor cdms2 cdutil python=3.8
    
 ***
 
-## Adding new data
+## Acquiring new data to add
 
 At LLNL, desired datasets are added by one of the team members (with permissions) helping to curate PCMDIobs to the following location: /p/user_pub/pmp/pmp_obs_preparation/orig/data.  Here, the contributor creates a new directory with a name that reasonably identifies the dataset.  In that directory, they include all of the data they have downloaded along with a README.txt file with the following information:  1) The URL where the dataset was retrieved, 2) the date it was downloaded, and 3) the email address of the person who retrieved and processed the data.  To further provenance documentation this information will eventually be added to the netCDF files via the placeholder "curation_provenance" attribute.
+
+## Prepare to process the data
+
+Add a new issue and branch for the processing, for example:
+
+issue: New data for preparing ERA5 3D data 
+create branch: 7_era5-3d_pjg  (for issue #7)
 
 ## Using CMOR to prepare the data
 
@@ -22,6 +29,8 @@ Many examples are available at https://github.com/PCMDI/PCMDIobs-cmor-tables/tre
 Once set up, a typical execution is:
 
 python runCmor_CERES4.1_2D.py
+
+A dry-run should be external to the PCMDIobs database.  Once successfully tested, create a pull request for the team to verify before merging to master.
 
 ## QC and miscellaneous processing:
 
