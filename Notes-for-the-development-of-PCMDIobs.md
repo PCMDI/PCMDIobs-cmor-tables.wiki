@@ -23,6 +23,10 @@ Once set up, a typical execution is:
 
 python runCmor_CERES4.1_2D.py
 
+## QC and miscellaneous processing:
+
+https://github.com/PCMDI/PCMDIobs-cmor-tables/tree/master/qc
+https://github.com/PCMDI/PCMDIobs-cmor-tables/tree/master/inputs/misc
 
 
 
